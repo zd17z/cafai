@@ -94,8 +94,8 @@ JavaScript).
 
 ## 8. Read-back as tags (2026-10-07)
 
-zay found the "We understood" panel clunky: long sentences in text boxes. It is now a set of short tags, approved from a
-clickable mockup, with four refinements zay accepted:
+The owner found the "We understood" panel clunky: long sentences in text boxes. It is now a set of short tags, approved from a
+clickable mockup, with four refinements the owner accepted:
 
 - Tags sit under plain group names (What you're making, What you use, Must have, Good to know). Claude writes each tag
   (one to four plain words) and keeps them few: at most 8, related ones merged, nothing for "I don't know what I need".
@@ -110,8 +110,8 @@ Refine (the filter chips) now keeps read-back edits instead of reading the descr
 
 ## 9. Shorter pick cards (2026-10-07)
 
-zay found the pick card long and hard to act on (the Sentry card had about 200 words before any drop-down). From a
-clickable mockup (https://claude.ai/artifact/Gx57xbPY4xBPe4L6jWhcgZ) zay approved this shape for every pick, plus four
+The owner found the pick card long and hard to act on (the Sentry card had about 200 words before any drop-down). From a
+clickable mockup (private design artifact) the owner approved this shape for every pick, plus four
 refinements:
 
 - **Decision first.** One pill, Add now / Add later / Not sure, replaces the Match bar, Confidence dots and "Do you need
@@ -144,10 +144,10 @@ second reviewer (access lines in particular, so none understates what a tool can
 
 ## 10. Logo and wordmark (2026-10-07)
 
-zay asked for a stronger logo and font for the header. After rejecting three abstract marks, they had their own sketch
+The owner asked for a stronger logo and font for the header. After rejecting three abstract marks, they had their own sketch
 refined: a coffee mug seen from above at an angle, with "a.i." in the latte art and steam rising. The message is "AI
 inside the coffee". Mockups are in /mnt/project-files/logo-green-tile/ (the shipped version) and the earlier
-/mnt/project-files/logo-*/ folders. zay tried a white tile (rejected: not enough clear space) and a steeper top view
+/mnt/project-files/logo-*/ folders. The owner tried a white tile (rejected: not enough clear space) and a steeper top view
 (rejected), and approved the green tile shown in the thread.
 
 - **Mark** (`public/brand/cafai-mark.svg`, 64-unit grid): a cream mug, close up, on a brand-green tile with 16-unit
@@ -156,7 +156,7 @@ inside the coffee". Mockups are in /mnt/project-files/logo-green-tile/ (the ship
   strands mirror each other. "a.i." is lowercase with dots, drawn as outlines, so the file needs no font.
 - **Favicon** (`src/app/icon.svg`): the letters cannot be read at tab size, so it shows a milk swirl instead, zooms the
   mug in a little and keeps two steam strands.
-- **Wordmark**: "caf.ai" in Bricolage Grotesque 700 (zay: "adds some personality or charm"), lowercase, 26px, -0.03em
+- **Wordmark**: "caf.ai" in Bricolage Grotesque 700 (the owner: "adds some personality or charm"), lowercase, 26px, -0.03em
   tracking, the dot in brand green (`--color-text-brand`). It is the only text in that face; next/font self-hosts it
   like the other two.
 - **Lockup**: 44px mark, 12px gap, the wordmark centred on the mark. Phones (700px and below): 40px and 22px.
@@ -165,9 +165,9 @@ inside the coffee". Mockups are in /mnt/project-files/logo-green-tile/ (the ship
 
 ## 11. "Found on" link with a page picture (2026-10-08)
 
-zay asked for a visible link on each card to where we found the tool, previewing that page on hover. Claude built three
-versions and tested them with zay's live-page idea on the 11 real pages (report:
-https://claude.ai/artifact/BPf5gkFMZJEQW2pB89ZVAa). zay chose "my first version": a dated picture we take ourselves,
+The owner asked for a visible link on each card to where we found the tool, previewing that page on hover. Three
+versions were built and tested with the owner's live-page idea on the 11 real pages (report:
+private design artifact). The owner chose "my first version": a dated picture we take ourselves,
 plus a separate Preview button on every device. Claude had recommended words only; the live page in a frame was ruled
 out (blocked by 7 of 11 sites and by our own security rules, and it let trackers run).
 
