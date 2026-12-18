@@ -15,7 +15,7 @@ Only the account owner can do steps 1 to 4. They create accounts and secrets in 
    keep the default Postgres version and pick the region *AWS US East (N. Virginia)*, which is closest to Vercel's
    default region. Click **Connect** and copy the connection string (it starts with `postgresql://`).
 2. **Hosting.** Sign up at [vercel.com](https://vercel.com) with GitHub, on the Hobby plan. Click **Add New → Project**,
-   import `zayd117/cafai` and click **Deploy**. The first deploy can't reach a database yet; step 5 fixes that.
+   import `zd17z/cafai` and click **Deploy**. The first deploy can't reach a database yet; step 5 fixes that.
 3. **Vercel token.** In Vercel, open **Account Settings → Tokens**, create a token named `cafai-setup` and copy it.
 4. **GitHub secrets.** In this repo, open **Settings → Secrets and variables → Actions** and add two repository secrets:
    - `DATABASE_ADMIN_URL`: the Neon connection string from step 1

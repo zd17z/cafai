@@ -1,5 +1,5 @@
 "use client";
-// The card's "Found on" line (UX_DECISIONS §11, zay's pick 2026-10-08): a link to the page the facts cite, and a
+// The card's "Found on" line (UX_DECISIONS §11, the owner's pick 2026-10-08): a link to the page the facts cite, and a
 // Preview button that shows a dated picture of that page we took ourselves. Resting on the link or tabbing to it
 // opens the same picture. The picture is served by Caf.ai (public/found-on/), so the other site hears nothing until
 // the link is clicked, and it loads only when someone asks for it.

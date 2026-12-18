@@ -82,10 +82,10 @@ describe("deployMain and waitReady", () => {
       ],
     });
     const ctx = { f, token: "t", teamId: "team_1" };
-    const d = await deployMain(ctx, project, "zayd117/cafai");
+    const d = await deployMain(ctx, project, "example-owner/cafai");
     const post = calls[0]!;
     expect(post.url.searchParams.get("teamId")).toBe("team_1");
-    expect(post.body).toEqual({ name: "cafai", project: "prj_1", target: "production", gitSource: { type: "github", org: "zayd117", repo: "cafai", ref: "main" } });
+    expect(post.body).toEqual({ name: "cafai", project: "prj_1", target: "production", gitSource: { type: "github", org: "example-owner", repo: "cafai", ref: "main" } });
     expect((await waitReady(ctx, d.id, { everyMs: 0 })).alias).toEqual(["cafai.vercel.app"]);
   });
   it("stops on a failed build", async () => {

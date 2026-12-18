@@ -4,7 +4,7 @@ Living notes for turning the built UI into a Figma file later, and for checking 
 Updated at every UI build chunk. Everything here describes what is **built and browser-verified**; unbuilt items are listed as such.
 
 Sources of truth, in order: the user's words → Master Plan v3.1 → wireframe canvas "Caf.ai Wireframes v3.1"
-(https://claude.ai/artifact/Ws1hft8GALEGne1L616Y4Y) → this code.
+(private design artifact) → this code.
 
 ## 1. Screens
 

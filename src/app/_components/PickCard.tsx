@@ -1,4 +1,4 @@
-// The pick card (plan §8 Card anatomy), redesigned 2026-10-07 from a mockup zay approved: a decision pill, a facts
+// The pick card (plan §8 Card anatomy), redesigned 2026-10-07 from a mockup the owner approved: a decision pill, a facts
 // line, one sentence on what it does, where we found it (2026-10-08) and four short lines, then "How to set it up" and
 // "More details". Match and
 // Confidence moved into More details (REGISTER A-042). Level 1 never shows MCP, stdio, OAuth, API or SDK; catalog facts
