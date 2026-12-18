@@ -147,7 +147,7 @@ second reviewer (access lines in particular, so none understates what a tool can
 The owner asked for a stronger logo and font for the header. After rejecting three abstract marks, they had their own sketch
 refined: a coffee mug seen from above at an angle, with "a.i." in the latte art and steam rising. The message is "AI
 inside the coffee". Mockups are in /mnt/project-files/logo-green-tile/ (the shipped version) and the earlier
-/mnt/project-files/logo-*/ folders. the owner tried a white tile (rejected: not enough clear space) and a steeper top view
+/mnt/project-files/logo-*/ folders. The owner tried a white tile (rejected: not enough clear space) and a steeper top view
 (rejected), and approved the green tile shown in the thread.
 
 - **Mark** (`public/brand/cafai-mark.svg`, 64-unit grid): a cream mug, close up, on a brand-green tile with 16-unit
@@ -167,7 +167,7 @@ inside the coffee". Mockups are in /mnt/project-files/logo-green-tile/ (the ship
 
 The owner asked for a visible link on each card to where we found the tool, previewing that page on hover. Three
 versions were built and tested with the owner's live-page idea on the 11 real pages (report:
-private design artifact). the owner chose "my first version": a dated picture we take ourselves,
+private design artifact). The owner chose "my first version": a dated picture we take ourselves,
 plus a separate Preview button on every device. Claude had recommended words only; the live page in a frame was ruled
 out (blocked by 7 of 11 sites and by our own security rules, and it let trackers run).
 
